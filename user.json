@@ -1,1 +1,10 @@
-
+[
+  {
+    "device_id": "YOUR_FIRST_DEVICE_ID_HERE",
+    "password": "YOUR_FIRST_PASSWORD_HERE"
+  },
+  {
+    "device_id": "YOUR_SECOND_DEVICE_ID_HERE",
+    "password": "YOUR_SECOND_PASSWORD_HERE"
+  }
+]
